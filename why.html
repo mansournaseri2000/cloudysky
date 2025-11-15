@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Us | CloudySky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="index.html">CloudySky</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="why.html">Why Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn secondary" href="contact.html">Start a Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="fade-up">
+        <span class="badge">Why teams stay with us</span>
+        <h1 style="color:var(--color-primary-dark);">Strategy, craft, and delivery in one rhythm</h1>
+        <p>
+          Our studio acts like an internal launch squad. We pair senior strategists with design technologists,
+          ensuring your cloud story feels effortless from the first headline to the final interaction.
+        </p>
+      </div>
+      <div class="hero-visual fade-up">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1529333168438-43ea2b6c5d65?auto=format&fit=crop&w=900&q=80" alt="Strategy board" loading="lazy" />
+          <div style="margin-top:1rem;">
+            <strong style="color:var(--color-primary-dark); font-size:1.1rem;">Consistency Report</strong>
+            <p style="color:var(--color-muted);">90% components reused across platforms</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Three pillars of our partnership</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card fade-up">
+            <h3>Insight-led discovery</h3>
+            <p>We map your funnel, interview customers, and score every touchpoint before the first pixel.</p>
+          </article>
+          <article class="card fade-up">
+            <h3>Motion for meaning</h3>
+            <p>Micro animations guide focus and clarify value instead of adding noise.</p>
+          </article>
+          <article class="card fade-up">
+            <h3>Build-ready files</h3>
+            <p>Clean design systems, documentation, and component specs accelerate dev handoff.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-section">
+        <div class="highlight fade-up">
+          <h2 style="color:var(--color-primary-dark);">Our flow</h2>
+          <ol style="display:grid; gap:1rem; margin-top:1.5rem;">
+            <li><strong>Blueprint</strong> · Align on goals, KPIs, and audiences.</li>
+            <li><strong>Experience lab</strong> · Wireframes, prototypes, and narrative testing.</li>
+            <li><strong>System build</strong> · UI kits, motion specs, QA checklist.</li>
+            <li><strong>Launch + learn</strong> · Analytics hookups and enablement workshops.</li>
+          </ol>
+        </div>
+        <div class="fade-up">
+          <h2 style="color:var(--color-primary-dark);">Impact snapshots</h2>
+          <div class="grid" style="margin-top:1.5rem; gap:1rem;">
+            <article class="card">
+              <strong style="font-size:2rem; color:var(--color-primary);">+48%</strong>
+              <p>Demo requests for a hybrid cloud platform after redesign.</p>
+            </article>
+            <article class="card">
+              <strong style="font-size:2rem; color:var(--color-primary);">3.1x</strong>
+              <p>Content engagement on thought leadership hub.</p>
+            </article>
+            <article class="card">
+              <strong style="font-size:2rem; color:var(--color-primary);">2 weeks</strong>
+              <p>Average time from storyboard to ship-ready hero film.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> CloudySky Studio. Crafted in California.</p>
+      <div style="display:flex; gap:1rem;">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

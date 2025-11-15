@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudySky | Elevate cloud experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="index.html">CloudySky</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="why.html">Why Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn secondary" href="contact.html">Start a Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="fade-up">
+        <span class="badge">Cloud strategies for bold brands</span>
+        <h1 style="color: var(--color-primary-dark); font-size: clamp(2.5rem, 6vw, 3.5rem); margin: 1rem 0;">
+          Designing human cloud journeys with measurable impact
+        </h1>
+        <p>
+          We craft immersive digital experiences for cloud-first companies, combining thoughtful storytelling,
+          data-backed UX, and delightful micro-interactions that convert curious visitors into loyal advocates.
+        </p>
+        <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+          <a class="btn" href="contact.html">Book discovery call</a>
+          <a class="btn secondary" href="about.html">Explore our story</a>
+        </div>
+        <div class="stats" style="margin-top:2.5rem;">
+          <div class="stat">
+            <strong>120+</strong>
+            Experience-led launches in 18 months
+          </div>
+          <div class="stat">
+            <strong>34%</strong>
+            Avg. lift in qualified conversions
+          </div>
+          <div class="stat">
+            <strong>9.6</strong>
+            NPS from enterprise partners
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual fade-up">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Creative workspace" loading="lazy" />
+          <div style="display:flex; justify-content:space-between; margin-top:1.25rem;">
+            <div>
+              <p style="font-size:0.85rem; color:var(--color-muted);">Experience score</p>
+              <strong style="font-size:1.5rem; color:var(--color-primary-dark);">98/100</strong>
+            </div>
+            <div>
+              <p style="font-size:0.85rem; color:var(--color-muted);">Launch velocity</p>
+              <strong style="font-size:1.5rem; color:var(--color-accent);">4.2x</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>We turn cloud complexity into elegant touchpoints</h2>
+          <p>
+            From positioning to product walkthroughs, we design cohesive journeys that are as strategic as they are
+            beautiful.
+          </p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card fade-up">
+            <h3>Experience strategy</h3>
+            <p>Vision mapping, persona systems, and omnichannel story arcs aligned with revenue goals.</p>
+          </article>
+          <article class="card fade-up">
+            <h3>Interface systems</h3>
+            <p>Design languages built for scale with accessible components and responsive behaviour baked in.</p>
+          </article>
+          <article class="card fade-up">
+            <h3>Launch orchestration</h3>
+            <p>Editorial calendars, product video scripts, and campaign microsites delivered in sprint cycles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-section">
+        <div class="highlight fade-up">
+          <h2 style="color:var(--color-primary-dark);">Momentum program</h2>
+          <p>Three-month engagement that audits your current experience, rewires the narrative, and ships the new
+            website with guided enablement.</p>
+          <ul style="margin-top:1.5rem; display:grid; gap:0.8rem;">
+            <li>Week 1–2: Discovery intensives & success metrics</li>
+            <li>Week 3–6: System design, motion studies, and content studio</li>
+            <li>Week 7–12: Build, QA, and launch playbook</li>
+          </ul>
+          <a class="btn" style="margin-top:1.5rem;" href="why.html">See why teams pick us</a>
+        </div>
+        <div class="fade-up">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=900&q=80" alt="Team collaboration" loading="lazy" style="border-radius:var(--radius-lg); box-shadow:var(--shadow-soft);" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> CloudySky Studio. Crafted in California.</p>
+      <div style="display:flex; gap:1rem;">
+        <a href="why.html">Why Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

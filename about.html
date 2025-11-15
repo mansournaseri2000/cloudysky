@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | CloudySky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="index.html">CloudySky</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="why.html">Why Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn secondary" href="contact.html">Start a Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="fade-up">
+        <span class="badge">Our Story</span>
+        <h1 style="color:var(--color-primary-dark);">Born from cloud ops, built for design excellence</h1>
+        <p>
+          CloudySky started as a tight partnership between infrastructure architects and narrative designers. Today
+          we choreograph multi-disciplinary teams who blend product thinking, UX research, and brand to deliver
+          cohesive experiences for ambitious cloud platforms.
+        </p>
+        <div class="stats" style="margin-top:2rem;">
+          <div class="stat">
+            <strong>18</strong>
+            Specialists spanning strategy, UX, motion, dev
+          </div>
+          <div class="stat">
+            <strong>4</strong>
+            Studios worldwide collaborating remotely
+          </div>
+          <div class="stat">
+            <strong>92%</strong>
+            Repeat partnerships beyond the first launch
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual fade-up">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=80" alt="Studio" loading="lazy" />
+          <p style="margin-top:1.5rem; color:var(--color-muted);">
+            “We believe B2B cloud narratives can be vibrant, human, and conversion-minded all at once.”
+          </p>
+          <p style="margin-top:0.5rem; font-weight:600; color:var(--color-primary-dark);">Imani Brooke · Creative Director</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-section">
+        <div class="fade-up">
+          <h2 style="color:var(--color-primary-dark);">Values we act on</h2>
+          <div class="grid" style="gap:1rem; margin-top:1.5rem;">
+            <article class="card">
+              <h3>Depth before decoration</h3>
+              <p>Every animation, color, and line of copy must serve a measurable goal.</p>
+            </article>
+            <article class="card">
+              <h3>Transparent sprints</h3>
+              <p>Weekly artifacts, async Loom reviews, and shared scorecards keep you plugged in.</p>
+            </article>
+            <article class="card">
+              <h3>Accessibility first</h3>
+              <p>Inclusive design principles and WCAG 2.1 AA compliance are built in by default.</p>
+            </article>
+          </div>
+        </div>
+        <div class="highlight fade-up">
+          <h2 style="color:var(--color-primary-dark);">Milestones</h2>
+          <ul class="timeline" style="margin-top:1.5rem;">
+            <li>
+              <strong>2019</strong> · CloudySky launches with 3 founding partners.
+            </li>
+            <li>
+              <strong>2021</strong> · Introduced continuity program for scale-ups.
+            </li>
+            <li>
+              <strong>2023</strong> · Expanded to motion + film collective for launches.
+            </li>
+            <li>
+              <strong>2024</strong> · Recognized as top cloud experience studio by Haze Awards.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> CloudySky Studio. Crafted in California.</p>
+      <div style="display:flex; gap:1rem;">
+        <a href="why.html">Why Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

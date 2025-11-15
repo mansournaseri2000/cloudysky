@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | CloudySky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="index.html">CloudySky</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="why.html">Why Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn secondary" href="contact.html">Start a Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="fade-up">
+        <span class="badge">Let’s build together</span>
+        <h1 style="color:var(--color-primary-dark);">Tell us about your launch timeline</h1>
+        <p>
+          Share your goals and what success looks like. We respond within one business day with a tailored plan and
+          next steps.
+        </p>
+        <div class="grid" style="margin-top:2rem; gap:1rem;">
+          <article class="card">
+            <h3>Studio</h3>
+            <p>500 2nd Street, San Francisco, CA</p>
+            <p>Weekdays · 9am – 6pm PT</p>
+          </article>
+          <article class="card">
+            <h3>Direct line</h3>
+            <p><a href="tel:+14155551234">+1 (415) 555-1234</a></p>
+            <p><a href="mailto:hello@cloudysky.studio">hello@cloudysky.studio</a></p>
+          </article>
+        </div>
+      </div>
+      <div class="hero-visual fade-up">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=900&q=80" alt="Client workshop" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-section">
+        <div class="contact-card fade-up">
+          <h2 style="color:var(--color-primary-dark);">Project kickoff form</h2>
+          <form>
+            <input type="text" placeholder="Full name" required />
+            <input type="email" placeholder="Work email" required />
+            <input type="text" placeholder="Company" />
+            <textarea placeholder="What are you building?" required></textarea>
+            <button class="btn" type="submit">Send message</button>
+          </form>
+        </div>
+        <div class="fade-up">
+          <h2 style="color:var(--color-primary-dark);">Global HQ</h2>
+          <iframe title="CloudySky Studio" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019722475937!2d-122.39997232367154!3d37.7869964122438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064c8c8c8c9%3A0x3a0c8dd0b2fa2a3b!2s500%202nd%20St%2C%20San%20Francisco%2C%20CA%2094107!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="350" style="border:0; border-radius:var(--radius-md); box-shadow:var(--shadow-soft);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> CloudySky Studio. Crafted in California.</p>
+      <div style="display:flex; gap:1rem;">
+        <a href="index.html">Home</a>
+        <a href="why.html">Why Us</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
